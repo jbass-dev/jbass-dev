@@ -41,8 +41,18 @@ A streaming chat app that lets you switch models mid-conversation, with history,
 
 ## 🛠 Tech Stack
 
-**Languages:** JavaScript · TypeScript · HTML5 · CSS3 · SQL  
-**Frontend:** React · Next.js · Vite · Tailwind CSS · Redux Toolkit · Accessibility  
-**Backend & Data:** Node.js · Express · REST APIs · PostgreSQL · Prisma · Firebase · Firestore  
-**AI:** Groq · OpenRouter · LLM APIs · SSE streaming  
-**Testing & Deploy:** Vitest · Jest · React Testing Library · Playwright · GitHub Actions · Docker · Vercel · Railway · Cloudflare R2
+**Languages:** JavaScript · TypeScript · Python · Kotlin · HTML5 · CSS3 · SQL
+
+**Frontend:** React · Next.js · Vite · Tailwind CSS · Redux Toolkit · Responsive Design · Accessibility
+
+**Backend & Data:** Node.js · Express · REST APIs · Auth · PostgreSQL · Prisma · Firebase · Firestore
+
+**AI:** LLM Integration · RAG · AI Agents · Tool Calling · Guardrails & Output Validation · Prompt & Context Engineering · Conversation Memory · Groq · OpenRouter · SSE streaming
+
+**Android:** Jetpack Compose · Material Design 3 · MVVM · Navigation Compose · Coroutines & Flow · StateFlow · Firebase Auth
+
+**Testing:** Vitest · Jest · React Testing Library · Playwright · JUnit · Python testing · API & schema testing
+
+**DevOps:** Git · GitHub Actions · CI/CD · Docker · Vercel · Railway · Render · Northflank · Cloudflare R2
+
+**Integrations & Tools:** Stripe · Brave Search · Tavily · Open-Meteo · Remotive · RemoteOK · Jobicy · Arbeitnow · Figma · Excel
